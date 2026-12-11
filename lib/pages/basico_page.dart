@@ -54,20 +54,26 @@ class BasicoPage extends StatelessWidget {
               children:[
                   Column(
                     children: [
-                      Icon(Icons.call,color: Colors.blue,size: 40),
+                      Icon(Icons.developer_mode ,color: Colors.blue,size: 40),
                       Text('Telefono',style: TextStyle(fontSize: 15, color: Colors.blue),)
                       
                     ],
                   ),
                   Column(
                     children: [
-                      Icon(Icons.near_me , color: Colors.blue,size: 40),
+                      Icon(Icons.phone_callback , color: Colors.blue,size: 40),
                       Text('ruta',style: TextStyle(fontSize: 15, color: Colors.blue),)
                     ],
                   ),
                   Column(
                     children: [
-                      Icon(Icons.share , color: Colors.blue,size: 40),
+                      Icon(Icons.directions , color: Colors.blue,size: 40),
+                      Text('ruta',style: TextStyle(fontSize: 15, color: Colors.blue),)
+                    ],
+                  ),
+                  Column(
+                    children: [
+                      Icon(Icons.system_update_tv_rounded , color: Colors.blue,size: 40),
                       Text('Compartir', style: TextStyle(fontSize: 15, color: Colors.blue),)
                     ],
               
